@@ -1,0 +1,6 @@
+LOCAL_API_SHARED_SECRET=replace-me
+REMOTE_FALLBACK_ENABLED=false
+REMOTE_API_BASE_URL=https://mrfakename-z-image-turbo.hf.space
+REMOTE_API_NAME=generate_image
+REMOTE_API_BEARER_TOKEN=
+DEBUG_ALLOW_UNLIMITED=false

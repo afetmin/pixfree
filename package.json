@@ -1,0 +1,17 @@
+{
+  "name": "pixfree",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:start": "node scripts/dev.js start",
+    "dev:stop": "node scripts/dev.js stop",
+    "dev:status": "node scripts/dev.js status",
+    "dev:worker": "npm run dev --workspace apps/worker",
+    "deploy:worker": "npm run deploy --workspace apps/worker",
+    "dev:web": "npm run dev --workspace apps/web",
+    "build:web": "npm run build --workspace apps/web",
+    "dev:local-api": "uv run --python apps/local-api/.venv/Scripts/python.exe uvicorn app.main:app --host 127.0.0.1 --port 8000"
+  }
+}

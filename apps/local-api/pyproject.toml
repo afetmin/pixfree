@@ -1,0 +1,32 @@
+[project]
+name = "pixfree-local-api"
+version = "0.1.0"
+description = "Local FastAPI inference service for Pixfree"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "accelerate>=1.11.0",
+  "diffusers>=0.35.0",
+  "fastapi>=0.118.0",
+  "huggingface-hub>=0.36.0",
+  "httpx[socks]>=0.28.0",
+  "pillow>=11.3.0",
+  "protobuf>=6.0.0",
+  "python-dotenv>=1.1.0",
+  "safetensors>=0.6.0",
+  "sentencepiece>=0.2.1",
+  "transformers>=4.57.0",
+  "uvicorn[standard]>=0.37.0",
+]
+
+[dependency-groups]
+dev = [
+  "httpx>=0.28.0",
+  "pytest>=8.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
